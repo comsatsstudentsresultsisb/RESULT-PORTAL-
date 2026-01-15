@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Result Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box">
+  <h2>Result Portal</h2>
+  <p class="uni">COMSATS University ISLAMABAD Result Portal</p>
+
+  <input type="text" id="user" placeholder="Username">
+  <input type="password" id="pass" placeholder="Password">
+
+  <button onclick="login()">Login</button>
+
+  <p class="note">Academic RESULT </p>
+</div>
+
+<script>
+function login() {
+  let u = document.getElementById("user").value;
+  let p = document.getElementById("pass").value;
+
+  if (u === "MuhammadTashfeen" && p === "SP24-BAF-074") {
+    window.location.href = "result.html";
+  } else {
+    alert("Invalid Login");
+  }
+}
+</script>
+
+</body>
+</html>
